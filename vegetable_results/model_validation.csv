@@ -1,0 +1,4 @@
+Engine,Symmetric Matrix,Valid Self Similarity,Valid Score Range,No Missing Values,Zero Vectors
+macro,True,True,True,True,0
+micro,True,True,True,True,0
+holistic,True,True,True,True,0

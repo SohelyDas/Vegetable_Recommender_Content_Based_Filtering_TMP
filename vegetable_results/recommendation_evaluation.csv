@@ -1,0 +1,5 @@
+Comparison,Top-5 Overlap (%)
+Holistic vs PCA,82.76595744680849
+Cosine vs Euclidean,74.46808510638296
+Macro vs Micro,20.638297872340427
+Holistic vs Balanced Weighting,88.93617021276596

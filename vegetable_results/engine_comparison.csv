@@ -1,0 +1,16 @@
+Rank,Vegetable,Similarity Score,Engine
+1,"Beetroots or beets, raw",0.9937317947616847,macro
+2,"Carrots, raw",0.9599322708798873,macro
+3,"Onions, cooked",0.9418440717417856,macro
+4,"Sweet Potato, cooked",0.9108988019985697,macro
+5,"Onions, raw",0.9099111342799074,macro
+1,"Beetroots or beets, raw",0.9968582552907084,micro
+2,"Radishes, raw",0.8582770311230548,micro
+3,"Celery, cooked",0.8573846225152474,micro
+4,"Celery, raw",0.8353512176352843,micro
+5,"Turnips or swede, raw",0.8074542086409351,micro
+1,"Beetroots or beets, raw",0.9897893728419223,holistic
+2,"Onions, cooked",0.7578981955818512,holistic
+3,"Turnips or swede, raw",0.7013924079721988,holistic
+4,"Onions, raw",0.6894893029806161,holistic
+5,"Cabbage, red, raw",0.5406156046068061,holistic

@@ -1,0 +1,22 @@
+Feature,Values before conversion,Valid numeric values,New missing values
+water (g),94,94,0
+protein (g),94,94,0
+total fat (g),94,94,0
+carbohydrates (g),94,94,0
+fiber (g),94,93,1
+sugars (g),94,82,12
+energy_kcal,94,94,0
+calcium (mg),94,94,0
+iron (mg),94,94,0
+magnesium (mg),94,94,0
+phosphorus (mg),94,94,0
+potassium (mg),94,94,0
+sodium (g),94,94,0
+vitamin a (iu),94,94,0
+vitamin c (mg),94,94,0
+vitamin b1 (mg),94,94,0
+vitamin b2 (mg),94,94,0
+vitamin b3 (mg),94,94,0
+vitamin b5 (mg),94,94,0
+vitamin b6 (mg),94,94,0
+vitamin e (mg),94,82,12

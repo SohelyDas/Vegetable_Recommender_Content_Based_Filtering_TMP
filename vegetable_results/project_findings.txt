@@ -1,0 +1,28 @@
+
+VEGETABLE RECOMMENDATION SYSTEM
+============================================
+
+Original records: 96
+Vegetables analyzed: 94
+
+Nutritional features: 21
+Macronutrient features: 7
+Micronutrient features: 14
+
+Missing values imputed: 25
+
+Original dimensions: 21
+PCA dimensions: 10
+
+PCA explained variance: 91.20%
+Dimensionality reduction: 52.38%
+
+Top-5 recommendation overlap:
+
+Original vs PCA: 82.77%
+Cosine vs Euclidean: 74.47%
+Macro vs Micro: 20.64%
+Holistic vs Weighted: 88.94%
+
+Three primary recommendation engines implemented.
+Additional similarity and weighting experiments completed.
